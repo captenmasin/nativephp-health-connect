@@ -1,0 +1,3 @@
+package com.captenmasin.nativephp.healthconnect
+
+class HealthConnectViewPermissionUsageActivity : HealthConnectPermissionsRationaleActivity()

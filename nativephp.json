@@ -1,0 +1,45 @@
+{
+    "namespace": "HealthConnect",
+    "bridge_functions": [
+        {
+            "name": "HealthConnect.Status",
+            "android": "com.captenmasin.nativephp.healthconnect.HealthConnectFunctions.Status",
+            "android_params": ["context"],
+            "description": "Return Android Health Connect availability and permission state."
+        },
+        {
+            "name": "HealthConnect.RequestPermissions",
+            "android": "com.captenmasin.nativephp.healthconnect.HealthConnectFunctions.RequestPermissions",
+            "android_params": ["activity"],
+            "description": "Launch the Android Health Connect permission flow."
+        },
+        {
+            "name": "HealthConnect.ReadWorkouts",
+            "android": "com.captenmasin.nativephp.healthconnect.HealthConnectFunctions.ReadWorkouts",
+            "android_params": ["context"],
+            "description": "Read normalized Health Connect workout records for the requested sync window."
+        },
+        {
+            "name": "HealthConnect.SyncNow",
+            "android": "com.captenmasin.nativephp.healthconnect.HealthConnectFunctions.SyncNow",
+            "android_params": ["context"],
+            "description": "Alias for HealthConnect.ReadWorkouts."
+        }
+    ],
+    "android": {
+        "min_version": 33,
+        "permissions": [
+            "android.permission.health.READ_EXERCISE",
+            "android.permission.health.READ_TOTAL_CALORIES_BURNED",
+            "android.permission.health.READ_ACTIVE_CALORIES_BURNED"
+        ],
+        "dependencies": {
+            "implementation": [
+                "androidx.health.connect:connect-client:1.1.0"
+            ]
+        }
+    },
+    "ios": {
+        "min_version": 18
+    }
+}

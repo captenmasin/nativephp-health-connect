@@ -1,0 +1,30 @@
+{
+    "name": "captenmasin/nativephp-health-connect",
+    "description": "NativePHP plugin for reading normalized Android Health Connect workout data.",
+    "type": "nativephp-plugin",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "nativephp/mobile": "^3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Captenmasin\\NativeHealthConnect\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Captenmasin\\NativeHealthConnect\\HealthConnectServiceProvider"
+            ],
+            "aliases": {
+                "HealthConnect": "Captenmasin\\NativeHealthConnect\\Facades\\HealthConnect"
+            }
+        },
+        "nativephp": {
+            "manifest": "nativephp.json"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
